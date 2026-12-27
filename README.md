@@ -38,20 +38,6 @@ Currently, I'm expanding my expertise into **AI Engineering and Generative AI**,
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-### 🛠️ Projects
-
-- AI Test Case Generator — Building an LLM-powered application to generate software test cases from requirements.
-
-### 🎯 Career Goal
-
-Building practical AI applications and developing expertise in AI Engineering, Generative AI, LLM applications and intelligent agents.
-
-### 🤝 Connect With Me
-
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/aditya-narayan-maurya-1b6204237/)
-- GitHub: https://github.com/Aditya9329
-
-
 
 ## 📊 GitHub Statistics
 
@@ -59,7 +45,6 @@ Building practical AI applications and developing expertise in AI Engineering, G
   <img src="https://github-stats-extended.vercel.app/api?username=Aditya9329&show_icons=true&theme=github_dark&hide_border=true" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aditya9329&layout=compact&theme=github_dark&hide_border=true" height="165" />
 </p>
-
 
 
 ## 🚀 Featured AI Projects
@@ -91,3 +76,18 @@ An AI assistant that connects language models with external tools through the Mo
 **Tech Stack:** Python | MCP | LLM
 
 **Status:** Planned
+
+
+### 🎯 Career Goal
+
+Building practical AI applications and developing expertise in AI Engineering, Generative AI, LLM applications and intelligent agents.
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with professionals working in AI, Generative AI, LLM applications and automation engineering.
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/aditya-narayan-maurya-1b6204237/)
+- 💻 GitHub: [Aditya9329](https://github.com/Aditya9329)
+
