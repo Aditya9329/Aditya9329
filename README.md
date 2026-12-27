@@ -30,10 +30,15 @@ Currently, I'm expanding my expertise into **AI Engineering and Generative AI**,
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 
-**Automation & Testing**
+### Automation & Testing
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge&logo=testng&logoColor=white)
+
+**Automation Concepts:** POM, Data-Driven Testing, Explicit Waits, Cross-Browser Testing, Parallel Execution
+
+**Testing:** Manual Testing, Functional Testing, Regression Testing, Smoke Testing, UAT, API Testing
 
 **Tools**
 
