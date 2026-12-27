@@ -52,9 +52,10 @@ Building practical AI applications and developing expertise in AI Engineering, G
 - GitHub: https://github.com/Aditya9329
 
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aditya9329&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya9329&layout=compact&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Aditya9329&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aditya9329&layout=compact&theme=github_dark&hide_border=true" height="165" />
 </p>
