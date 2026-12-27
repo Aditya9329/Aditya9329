@@ -59,3 +59,35 @@ Building practical AI applications and developing expertise in AI Engineering, G
   <img src="https://github-stats-extended.vercel.app/api?username=Aditya9329&show_icons=true&theme=github_dark&hide_border=true" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aditya9329&layout=compact&theme=github_dark&hide_border=true" height="165" />
 </p>
+
+
+
+## 🚀 Featured AI Projects
+
+### 1. AI Test Case Generator
+An LLM-powered application that generates software test cases from natural-language requirements.
+
+**Tech Stack:** Python | LangChain | Ollama | Qwen
+
+**Status:** In Progress
+
+### 2. RAG Document Assistant
+An AI application designed to answer questions using information retrieved from uploaded documents.
+
+**Tech Stack:** Python | LangChain | Vector Database
+
+**Status:** Planned
+
+### 3. AI Agent with Tool Calling
+An AI agent designed to interact with external tools and execute supported tasks.
+
+**Tech Stack:** Python | LangChain | Tool Calling
+
+**Status:** Planned
+
+### 4. MCP-powered AI Assistant
+An AI assistant that connects language models with external tools through the Model Context Protocol.
+
+**Tech Stack:** Python | MCP | LLM
+
+**Status:** Planned
