@@ -32,5 +32,5 @@ Building practical AI applications and developing expertise in AI Engineering, G
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/aditya-narayan-maurya-1b6204237/
 - GitHub: https://github.com/Aditya9329
